@@ -106,7 +106,7 @@ export function Navbar() {
                 className="mt-2 inline-flex items-center justify-center gap-2 rounded-xl border border-cobalt/25 bg-cobalt/10 px-4 py-3 text-sm font-semibold text-cobalt"
               >
                 <Mic className="h-4 w-4" />
-                Try Voice AI (বাংলা / EN)
+                Try Voice AI (English &amp; Bangla)
               </a>
               <a
                 href="#contact"

@@ -71,7 +71,7 @@ export function Contact() {
                     </div>
                     <div>
                       <div className="text-xs text-cobalt font-medium">
-                        Instant Answer · বাংলা &amp; English
+                        Instant Answer · English &amp; Bangla
                       </div>
                       <div className="text-sm font-semibold text-ink">
                         Talk to MavroNex Voice AI

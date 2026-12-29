@@ -133,12 +133,12 @@ export const PROJECTS: ProjectItem[] = [
     title: "MavroNex Voice AI",
     category: "AI & Data",
     summary:
-      "Bilingual AI voice assistant demo (বাংলা & English) where visitors can speak directly to learn about MavroNex Solutions, our founders, services, and projects using 96kbps neural voices.",
-    stack: ["Voice AI", "Next.js", "বাংলা & English", "Neural TTS"],
+      "Bilingual AI voice assistant (English & Bangla) where visitors can speak directly to learn about MavroNex Solutions, our founders, services, and projects using 96kbps neural voices.",
+    stack: ["Voice AI", "Next.js", "English & Bangla", "Neural TTS"],
     badge: "Live Voice AI",
     liveUrl: "https://mavronex-voice.vercel.app/",
     gradient: "from-cobalt/20 via-indigo-500/10 to-transparent",
-    metrics: "BN-BD & EN-US",
+    metrics: "EN-US & BN-BD",
   },
   {
     id: "agrochrono",
