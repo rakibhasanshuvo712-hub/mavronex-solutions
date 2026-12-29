@@ -7,11 +7,11 @@ export function Footer() {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="border-t border-white/8 bg-[#05070C] py-12">
+    <footer className="bg-ink text-slate-300 py-14">
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <div className="flex flex-col justify-between gap-8 md:flex-row md:items-center">
           <div>
-            <Logo showTagline />
+            <Logo showTagline inverted />
             <p className="mt-3 max-w-sm text-xs leading-relaxed text-slate-400">
               Modern software engineering, AI/ML platforms, and digital products
               crafted in Savar, Dhaka for startups and businesses worldwide.
@@ -32,7 +32,7 @@ export function Footer() {
               href={COMPANY.facebook}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1 transition-colors hover:text-cyan-300"
+              className="inline-flex items-center gap-1 transition-colors hover:text-white"
             >
               Facebook
               <ArrowUpRight className="h-3.5 w-3.5" />
@@ -58,7 +58,7 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-10 flex flex-col items-start justify-between gap-3 border-t border-white/5 pt-6 text-xs text-slate-500 sm:flex-row sm:items-center">
+        <div className="mt-10 flex flex-col items-start justify-between gap-3 border-t border-white/10 pt-6 text-xs text-slate-500 sm:flex-row sm:items-center">
           <p>© {year} MavroNex Solutions. All rights reserved.</p>
           <p className="font-mono">
             CEO: Meherin Jahan · CTO: Rakib Hasan Shuvo

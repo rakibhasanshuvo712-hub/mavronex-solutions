@@ -21,24 +21,27 @@ export function Projects() {
       : PROJECTS.filter((project) => project.category === active);
 
   return (
-    <section id="work" className="relative py-20 sm:py-28">
+    <section
+      id="work"
+      className="relative border-y border-hairline bg-canvasAlt/70 py-20 sm:py-28"
+    >
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
           <div className="max-w-2xl">
-            <p className="font-mono text-xs uppercase tracking-[0.22em] text-cyan-400">
-              Selected Work
+            <p className="font-mono text-xs font-semibold uppercase tracking-[0.22em] text-cobalt">
+              02 / Selected Work
             </p>
-            <h2 className="mt-3 font-display text-3xl font-bold tracking-tight text-white sm:text-5xl">
+            <h2 className="mt-3 font-display text-3xl font-bold tracking-tight text-ink sm:text-5xl">
               Real products built by our founding team.
             </h2>
-            <p className="mt-3 text-sm leading-relaxed text-slate-400 sm:text-base">
+            <p className="mt-3 text-sm leading-relaxed text-inkMuted sm:text-base">
               Every project below is live or open-source — spanning AgriTech AI,
               NASA climate analytics, SaaS architecture, and community platforms.
             </p>
           </div>
 
           {/* Filter Pills */}
-          <div className="flex flex-wrap gap-1.5 rounded-2xl border border-white/8 bg-white/[0.03] p-1.5">
+          <div className="flex flex-wrap gap-1.5 rounded-2xl border border-hairline bg-white p-1.5 shadow-sm">
             {CATEGORIES.map((category) => {
               const isSelected = active === category;
               return (
@@ -46,17 +49,15 @@ export function Projects() {
                   key={category}
                   type="button"
                   onClick={() => setActive(category)}
-                  className={`relative rounded-xl px-4 py-2 text-xs font-medium transition-colors sm:text-sm ${
-                    isSelected
-                      ? "text-obsidian"
-                      : "text-slate-300 hover:text-white"
+                  className={`relative rounded-xl px-4 py-2 text-xs font-semibold transition-colors sm:text-sm ${
+                    isSelected ? "text-white" : "text-inkMuted hover:text-ink"
                   }`}
                 >
                   {isSelected && (
                     <motion.span
                       layoutId="activeProjectFilter"
                       transition={{ type: "spring", stiffness: 380, damping: 32 }}
-                      className="absolute inset-0 rounded-xl bg-cyan-400"
+                      className="absolute inset-0 rounded-xl bg-ink"
                     />
                   )}
                   <span className="relative z-10">{category}</span>
@@ -75,32 +76,28 @@ export function Projects() {
               <motion.article
                 key={project.id}
                 layout
-                initial={{ opacity: 0, scale: 0.96 }}
+                initial={{ opacity: 0, scale: 0.97 }}
                 animate={{ opacity: 1, scale: 1 }}
-                exit={{ opacity: 0, scale: 0.96 }}
-                transition={{ duration: 0.3 }}
-                className="group glass glass-hover relative flex flex-col justify-between overflow-hidden rounded-3xl p-7"
+                exit={{ opacity: 0, scale: 0.97 }}
+                transition={{ duration: 0.28 }}
+                className="group editorial-card relative flex flex-col justify-between rounded-3xl p-7"
               >
-                <div
-                  className={`pointer-events-none absolute inset-0 bg-gradient-to-br ${project.gradient} opacity-60 transition-opacity duration-500 group-hover:opacity-100`}
-                />
-
-                <div className="relative z-10">
+                <div>
                   <div className="flex items-center justify-between gap-3">
-                    <span className="rounded-full border border-white/12 bg-black/35 px-3 py-1 font-mono text-[11px] font-medium text-cyan-200 backdrop-blur-sm">
+                    <span className="rounded-full border border-cobalt/20 bg-cobalt/8 px-3 py-1 font-mono text-[11px] font-semibold text-cobalt">
                       {project.badge}
                     </span>
                     {project.metrics && (
-                      <span className="font-mono text-[11px] text-slate-400">
+                      <span className="font-mono text-[11px] text-inkMuted">
                         {project.metrics}
                       </span>
                     )}
                   </div>
 
-                  <h3 className="mt-5 font-display text-2xl font-bold text-white transition-colors group-hover:text-cyan-200">
+                  <h3 className="mt-5 font-display text-2xl font-bold text-ink transition-colors group-hover:text-cobalt">
                     {project.title}
                   </h3>
-                  <p className="mt-3 text-sm leading-relaxed text-slate-300/90">
+                  <p className="mt-3 text-sm leading-relaxed text-inkMuted">
                     {project.summary}
                   </p>
 
@@ -108,7 +105,7 @@ export function Projects() {
                     {project.stack.map((item) => (
                       <span
                         key={item}
-                        className="rounded-lg border border-white/8 bg-black/25 px-2.5 py-1 font-mono text-[11px] text-slate-300"
+                        className="rounded-lg border border-hairline bg-canvas px-2.5 py-1 font-mono text-[11px] font-medium text-inkMuted"
                       >
                         {item}
                       </span>
@@ -116,13 +113,13 @@ export function Projects() {
                   </div>
                 </div>
 
-                <div className="relative z-10 mt-7 flex flex-wrap items-center gap-3 border-t border-white/10 pt-5">
+                <div className="mt-7 flex flex-wrap items-center gap-3 border-t border-hairline pt-5">
                   {project.liveUrl && (
                     <a
                       href={project.liveUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1.5 rounded-xl bg-white/10 px-4 py-2 text-xs font-semibold text-white transition-colors hover:bg-cyan-400 hover:text-obsidian"
+                      className="inline-flex items-center gap-1.5 rounded-xl bg-ink px-4 py-2 text-xs font-semibold text-white transition-colors hover:bg-cobalt"
                     >
                       <ExternalLink className="h-3.5 w-3.5" />
                       Live Demo
@@ -132,11 +129,11 @@ export function Projects() {
                     href={project.repoUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1.5 rounded-xl border border-white/10 bg-black/20 px-4 py-2 text-xs font-medium text-slate-200 transition-colors hover:border-white/25 hover:text-white"
+                    className="inline-flex items-center gap-1.5 rounded-xl border border-hairline bg-white px-4 py-2 text-xs font-semibold text-ink transition-colors hover:border-ink"
                   >
                     <Github className="h-3.5 w-3.5" />
                     Source Code
-                    <ArrowUpRight className="h-3.5 w-3.5 text-slate-400" />
+                    <ArrowUpRight className="h-3.5 w-3.5 text-inkMuted" />
                   </a>
                 </div>
               </motion.article>

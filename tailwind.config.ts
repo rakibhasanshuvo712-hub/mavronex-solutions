@@ -14,30 +14,24 @@ const config: Config = {
         mono: ["var(--font-jetbrains-mono)", "monospace"],
       },
       colors: {
-        obsidian: "#06080E",
-        surface: "#0C101A",
-        surfaceElevated: "#121826",
-        cyanAccent: "#22D3EE",
-        indigoAccent: "#818CF8",
+        canvas: "#F6F5F0",
+        canvasAlt: "#ECEAE2",
+        ink: "#111315",
+        inkMuted: "#4E545E",
+        hairline: "#DDD9CE",
+        cobalt: "#1B4DFF",
+        cobaltDark: "#1238C4",
+        vermilion: "#E5482E",
+        emeraldBrand: "#0D7A5F",
       },
       animation: {
-        "marquee": "marquee 32s linear infinite",
-        "pulse-slow": "pulse 6s cubic-bezier(0.4, 0, 0.6, 1) infinite",
-        "float": "float 8s ease-in-out infinite",
+        marquee: "marquee 34s linear infinite",
       },
       keyframes: {
         marquee: {
           "0%": { transform: "translateX(0%)" },
           "100%": { transform: "translateX(-50%)" },
         },
-        float: {
-          "0%, 100%": { transform: "translateY(0px)" },
-          "50%": { transform: "translateY(-12px)" },
-        },
-      },
-      backgroundImage: {
-        "grid-pattern":
-          "linear-gradient(to right, rgba(255,255,255,0.04) 1px, transparent 1px), linear-gradient(to bottom, rgba(255,255,255,0.04) 1px, transparent 1px)",
       },
     },
   },

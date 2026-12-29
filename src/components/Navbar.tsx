@@ -28,7 +28,7 @@ export function Navbar() {
       <div
         className={`mx-auto flex max-w-6xl items-center justify-between rounded-2xl px-4 py-2.5 sm:px-5 transition-all duration-300 ${
           scrolled
-            ? "glass shadow-[0_8px_40px_-16px_rgba(0,0,0,0.85)] border-white/10"
+            ? "editorial-nav"
             : "bg-transparent border border-transparent"
         }`}
       >
@@ -41,7 +41,7 @@ export function Navbar() {
             <a
               key={item.href}
               href={item.href}
-              className="rounded-lg px-3.5 py-2 text-sm font-medium text-slate-300 transition-colors hover:bg-white/5 hover:text-white"
+              className="rounded-lg px-3.5 py-2 text-sm font-medium text-inkMuted transition-colors hover:bg-ink/5 hover:text-ink"
             >
               {item.label}
             </a>
@@ -51,7 +51,7 @@ export function Navbar() {
         <div className="hidden items-center gap-3 md:flex">
           <a
             href="#contact"
-            className="inline-flex items-center gap-1.5 rounded-xl bg-white px-4 py-2 text-sm font-semibold text-obsidian transition-all hover:bg-cyan-300 hover:shadow-[0_0_24px_-4px_rgba(34,211,238,0.65)]"
+            className="inline-flex items-center gap-1.5 rounded-xl bg-ink px-4 py-2 text-sm font-semibold text-canvas transition-all hover:bg-cobalt"
           >
             Start a Project
             <ArrowUpRight className="h-4 w-4" />
@@ -62,7 +62,7 @@ export function Navbar() {
           type="button"
           onClick={() => setMobileOpen((prev) => !prev)}
           aria-label="Toggle navigation menu"
-          className="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-white/10 bg-white/5 text-slate-200 md:hidden"
+          className="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-hairline bg-white text-ink md:hidden"
         >
           {mobileOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
         </button>
@@ -74,8 +74,8 @@ export function Navbar() {
             initial={{ opacity: 0, y: -12 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -12 }}
-            transition={{ duration: 0.22 }}
-            className="glass mx-auto mt-2 max-w-6xl rounded-2xl p-4 md:hidden"
+            transition={{ duration: 0.2 }}
+            className="editorial-nav mx-auto mt-2 max-w-6xl rounded-2xl p-4 md:hidden"
           >
             <div className="flex flex-col gap-1">
               {NAV_LINKS.map((item) => (
@@ -83,7 +83,7 @@ export function Navbar() {
                   key={item.href}
                   href={item.href}
                   onClick={() => setMobileOpen(false)}
-                  className="rounded-xl px-4 py-3 text-sm font-medium text-slate-200 transition-colors hover:bg-white/5 hover:text-cyan-300"
+                  className="rounded-xl px-4 py-3 text-sm font-medium text-ink transition-colors hover:bg-ink/5"
                 >
                   {item.label}
                 </a>
@@ -91,7 +91,7 @@ export function Navbar() {
               <a
                 href="#contact"
                 onClick={() => setMobileOpen(false)}
-                className="mt-2 inline-flex items-center justify-center gap-2 rounded-xl bg-cyan-400 px-4 py-3 text-sm font-semibold text-obsidian"
+                className="mt-2 inline-flex items-center justify-center gap-2 rounded-xl bg-cobalt px-4 py-3 text-sm font-semibold text-white"
               >
                 Start a Project
                 <ArrowUpRight className="h-4 w-4" />

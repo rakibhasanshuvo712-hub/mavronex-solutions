@@ -12,10 +12,10 @@ export function ProcessAndFounders() {
       <section id="process" className="relative py-20 sm:py-24">
         <div className="mx-auto max-w-6xl px-4 sm:px-6">
           <div className="max-w-2xl">
-            <p className="font-mono text-xs uppercase tracking-[0.22em] text-cyan-400">
-              How We Work
+            <p className="font-mono text-xs font-semibold uppercase tracking-[0.22em] text-cobalt">
+              03 / How We Work
             </p>
-            <h2 className="mt-3 font-display text-3xl font-bold tracking-tight text-white sm:text-5xl">
+            <h2 className="mt-3 font-display text-3xl font-bold tracking-tight text-ink sm:text-5xl">
               From raw idea to production in clear sprints.
             </h2>
           </div>
@@ -24,19 +24,19 @@ export function ProcessAndFounders() {
             {PROCESS_STEPS.map((step, idx) => (
               <motion.div
                 key={step.number}
-                initial={{ opacity: 0, y: 20 }}
+                initial={{ opacity: 0, y: 18 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.25 }}
                 transition={{ duration: 0.45, delay: idx * 0.08 }}
-                className="glass relative rounded-3xl p-6 transition-colors hover:border-cyan-400/25"
+                className="editorial-card rounded-3xl p-6"
               >
-                <span className="font-mono text-xs font-semibold text-cyan-400">
+                <span className="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-cobalt/10 font-mono text-xs font-bold text-cobalt">
                   {step.number}
                 </span>
-                <h3 className="mt-4 font-display text-lg font-semibold text-white">
+                <h3 className="mt-4 font-display text-lg font-bold text-ink">
                   {step.title}
                 </h3>
-                <p className="mt-2.5 text-sm leading-relaxed text-slate-400">
+                <p className="mt-2.5 text-sm leading-relaxed text-inkMuted">
                   {step.description}
                 </p>
               </motion.div>
@@ -47,19 +47,15 @@ export function ProcessAndFounders() {
 
       {/* Founding Leadership */}
       <section id="founders" className="relative py-20 sm:py-28">
-        <div className="pointer-events-none absolute inset-0 -z-10">
-          <div className="absolute left-1/4 top-1/2 h-[360px] w-[520px] -translate-y-1/2 rounded-full bg-indigo-500/10 blur-[120px]" />
-        </div>
-
         <div className="mx-auto max-w-6xl px-4 sm:px-6">
           <div className="mx-auto max-w-2xl text-center">
-            <p className="font-mono text-xs uppercase tracking-[0.22em] text-cyan-400">
-              Leadership
+            <p className="font-mono text-xs font-semibold uppercase tracking-[0.22em] text-cobalt">
+              04 / Leadership
             </p>
-            <h2 className="mt-3 font-display text-3xl font-bold tracking-tight text-white sm:text-5xl">
+            <h2 className="mt-3 font-display text-3xl font-bold tracking-tight text-ink sm:text-5xl">
               Meet the founders behind MavroNex.
             </h2>
-            <p className="mt-3 text-sm leading-relaxed text-slate-400 sm:text-base">
+            <p className="mt-3 text-sm leading-relaxed text-inkMuted sm:text-base">
               No layers of account managers. Every product is architected and
               guided directly by our CEO and CTO.
             </p>
@@ -69,20 +65,14 @@ export function ProcessAndFounders() {
             {FOUNDERS.map((founder, idx) => (
               <motion.article
                 key={founder.name}
-                initial={{ opacity: 0, y: 24 }}
+                initial={{ opacity: 0, y: 22 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.25 }}
-                transition={{ duration: 0.55, delay: idx * 0.1 }}
-                className="group glass glass-hover relative overflow-hidden rounded-3xl p-7 sm:p-8"
+                transition={{ duration: 0.5, delay: idx * 0.1 }}
+                className="editorial-card relative overflow-hidden rounded-3xl p-7 sm:p-8"
               >
-                <div
-                  className={`pointer-events-none absolute -right-20 -top-20 h-56 w-56 rounded-full blur-3xl opacity-25 transition-opacity duration-500 group-hover:opacity-45 ${
-                    founder.accent === "cyan" ? "bg-cyan-400" : "bg-indigo-400"
-                  }`}
-                />
-
-                <div className="relative z-10 flex flex-col gap-5 sm:flex-row sm:items-center">
-                  <div className="relative h-24 w-24 shrink-0 overflow-hidden rounded-2xl border border-white/15 bg-slate-900 shadow-lg">
+                <div className="flex flex-col gap-5 sm:flex-row sm:items-center">
+                  <div className="relative h-24 w-24 shrink-0 overflow-hidden rounded-2xl border border-hairline bg-canvasAlt shadow-sm">
                     <img
                       src={founder.avatar}
                       alt={founder.name}
@@ -91,42 +81,42 @@ export function ProcessAndFounders() {
                   </div>
                   <div>
                     <span
-                      className={`inline-block rounded-full border px-3 py-0.5 font-mono text-[11px] font-semibold uppercase tracking-wider ${
+                      className={`inline-block rounded-full border px-3 py-0.5 font-mono text-[11px] font-bold uppercase tracking-wider ${
                         founder.accent === "cyan"
-                          ? "border-cyan-400/30 bg-cyan-400/10 text-cyan-300"
-                          : "border-indigo-400/30 bg-indigo-400/10 text-indigo-300"
+                          ? "border-cobalt/25 bg-cobalt/10 text-cobalt"
+                          : "border-ink bg-ink text-white"
                       }`}
                     >
                       {founder.shortRole}
                     </span>
-                    <h3 className="mt-2 font-display text-2xl font-bold text-white">
+                    <h3 className="mt-2 font-display text-2xl font-bold text-ink">
                       {founder.name}
                     </h3>
-                    <p className="text-sm text-slate-400">{founder.role}</p>
+                    <p className="text-sm text-inkMuted">{founder.role}</p>
                   </div>
                 </div>
 
-                <p className="relative z-10 mt-6 text-sm leading-relaxed text-slate-300">
+                <p className="mt-6 text-sm leading-relaxed text-inkMuted">
                   {founder.bio}
                 </p>
 
-                <div className="relative z-10 mt-5 flex flex-wrap gap-2">
+                <div className="mt-5 flex flex-wrap gap-2">
                   {founder.specialties.map((skill) => (
                     <span
                       key={skill}
-                      className="rounded-lg border border-white/8 bg-white/[0.03] px-2.5 py-1 font-mono text-[11px] text-slate-300"
+                      className="rounded-lg border border-hairline bg-canvas px-2.5 py-1 font-mono text-[11px] font-medium text-inkMuted"
                     >
                       {skill}
                     </span>
                   ))}
                 </div>
 
-                <div className="relative z-10 mt-7 flex flex-wrap items-center gap-2.5 border-t border-white/10 pt-5">
+                <div className="mt-7 flex flex-wrap items-center gap-2.5 border-t border-hairline pt-5">
                   <a
                     href={founder.portfolio}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1.5 rounded-xl bg-white/10 px-3.5 py-2 text-xs font-semibold text-white transition-colors hover:bg-cyan-400 hover:text-obsidian"
+                    className="inline-flex items-center gap-1.5 rounded-xl bg-ink px-3.5 py-2 text-xs font-semibold text-white transition-colors hover:bg-cobalt"
                   >
                     <Globe className="h-3.5 w-3.5" />
                     Portfolio
@@ -136,7 +126,7 @@ export function ProcessAndFounders() {
                     href={founder.github}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1.5 rounded-xl border border-white/10 bg-black/20 px-3.5 py-2 text-xs font-medium text-slate-200 transition-colors hover:border-white/25 hover:text-white"
+                    className="inline-flex items-center gap-1.5 rounded-xl border border-hairline bg-white px-3.5 py-2 text-xs font-semibold text-ink transition-colors hover:border-ink"
                   >
                     <Github className="h-3.5 w-3.5" />
                     GitHub
@@ -146,7 +136,7 @@ export function ProcessAndFounders() {
                       href={founder.linkedin}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1.5 rounded-xl border border-white/10 bg-black/20 px-3.5 py-2 text-xs font-medium text-slate-200 transition-colors hover:border-white/25 hover:text-white"
+                      className="inline-flex items-center gap-1.5 rounded-xl border border-hairline bg-white px-3.5 py-2 text-xs font-semibold text-ink transition-colors hover:border-ink"
                     >
                       <Linkedin className="h-3.5 w-3.5" />
                       LinkedIn
@@ -155,7 +145,7 @@ export function ProcessAndFounders() {
                   {"email" in founder && founder.email && (
                     <a
                       href={founder.email}
-                      className="inline-flex items-center gap-1.5 rounded-xl border border-white/10 bg-black/20 px-3.5 py-2 text-xs font-medium text-slate-200 transition-colors hover:border-white/25 hover:text-white"
+                      className="inline-flex items-center gap-1.5 rounded-xl border border-hairline bg-white px-3.5 py-2 text-xs font-semibold text-ink transition-colors hover:border-ink"
                     >
                       <Mail className="h-3.5 w-3.5" />
                       Email

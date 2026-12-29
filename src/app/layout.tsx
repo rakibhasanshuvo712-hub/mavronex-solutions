@@ -50,9 +50,10 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${inter.variable} ${spaceGrotesk.variable} ${jetbrainsMono.variable} dark`}
+      className={`${inter.variable} ${spaceGrotesk.variable} ${jetbrainsMono.variable}`}
     >
-      <body className="font-sans antialiased bg-obsidian text-slate-100 selection:bg-cyan-400/25">
+      <body className="font-sans antialiased bg-canvas text-ink selection:bg-cobalt/15">
+        <div className="paper-grain" aria-hidden="true" />
         {children}
       </body>
     </html>
