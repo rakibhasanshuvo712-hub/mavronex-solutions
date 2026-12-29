@@ -7,6 +7,7 @@ import {
   CheckCircle2,
   Mail,
   MapPin,
+  Mic,
   Send,
   Share2,
 } from "lucide-react";
@@ -58,6 +59,28 @@ export function Contact() {
               </p>
 
               <div className="mt-8 space-y-3.5">
+                <a
+                  href={COMPANY.voiceUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center justify-between gap-3 rounded-2xl border border-cobalt/30 bg-cobalt/[0.06] p-4 transition-colors hover:border-cobalt hover:bg-cobalt/[0.1]"
+                >
+                  <div className="flex items-center gap-3">
+                    <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-cobalt text-white">
+                      <Mic className="h-4 w-4" />
+                    </div>
+                    <div>
+                      <div className="text-xs text-cobalt font-medium">
+                        Instant Answer · বাংলা &amp; English
+                      </div>
+                      <div className="text-sm font-semibold text-ink">
+                        Talk to MavroNex Voice AI
+                      </div>
+                    </div>
+                  </div>
+                  <ArrowUpRight className="h-4 w-4 text-cobalt" />
+                </a>
+
                 <a
                   href={`mailto:${COMPANY.email}`}
                   className="flex items-center gap-3 rounded-2xl border border-hairline bg-canvas p-4 transition-colors hover:border-cobalt"

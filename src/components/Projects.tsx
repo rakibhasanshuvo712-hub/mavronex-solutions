@@ -125,16 +125,18 @@ export function Projects() {
                       Live Demo
                     </a>
                   )}
-                  <a
-                    href={project.repoUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1.5 rounded-xl border border-hairline bg-white px-4 py-2 text-xs font-semibold text-ink transition-colors hover:border-ink"
-                  >
-                    <Github className="h-3.5 w-3.5" />
-                    Source Code
-                    <ArrowUpRight className="h-3.5 w-3.5 text-inkMuted" />
-                  </a>
+                  {project.repoUrl && (
+                    <a
+                      href={project.repoUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1.5 rounded-xl border border-hairline bg-white px-4 py-2 text-xs font-semibold text-ink transition-colors hover:border-ink"
+                    >
+                      <Github className="h-3.5 w-3.5" />
+                      Source Code
+                      <ArrowUpRight className="h-3.5 w-3.5 text-inkMuted" />
+                    </a>
+                  )}
                 </div>
               </motion.article>
             ))}

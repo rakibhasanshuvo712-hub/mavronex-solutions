@@ -2,7 +2,7 @@
 
 import React from "react";
 import { motion } from "framer-motion";
-import { ArrowRight, ArrowUpRight, Sparkles } from "lucide-react";
+import { ArrowRight, ArrowUpRight, Mic, Sparkles } from "lucide-react";
 import { COMPANY, STATS, TECH_STACK } from "@/lib/data";
 
 export function Hero() {
@@ -109,15 +109,26 @@ export function Hero() {
                     (CTO)
                   </span>
                 </div>
-                <a
-                  href={COMPANY.facebook}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 rounded-xl bg-white px-3.5 py-2.5 text-xs font-semibold text-ink transition-colors hover:bg-cobalt hover:text-white"
-                >
-                  Follow on Facebook
-                  <ArrowUpRight className="h-3.5 w-3.5" />
-                </a>
+                <div className="flex flex-wrap items-center gap-2.5">
+                  <a
+                    href={COMPANY.voiceUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 rounded-xl bg-cobalt px-3.5 py-2.5 text-xs font-semibold text-white transition-colors hover:bg-cobaltDark"
+                  >
+                    <Mic className="h-3.5 w-3.5" />
+                    Talk to Voice AI
+                  </a>
+                  <a
+                    href={COMPANY.facebook}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 rounded-xl bg-white px-3.5 py-2.5 text-xs font-semibold text-ink transition-colors hover:bg-cobalt hover:text-white"
+                  >
+                    Follow on Facebook
+                    <ArrowUpRight className="h-3.5 w-3.5" />
+                  </a>
+                </div>
               </div>
             </div>
           </div>

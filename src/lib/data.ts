@@ -5,6 +5,7 @@ export const COMPANY = {
   location: "Savar, Dhaka, Bangladesh",
   email: "rakibhasanshuvo712@gmail.com",
   facebook: "https://www.facebook.com/profile.php?id=61596866216684",
+  voiceUrl: "https://mavronex-voice.vercel.app/",
   github: "https://github.com/rakibhasanshuvo712-hub/mavronex-solutions",
   availability: "Open for Q1 2027 Projects",
 };
@@ -121,12 +122,24 @@ export interface ProjectItem {
   stack: string[];
   badge: string;
   liveUrl?: string;
-  repoUrl: string;
+  repoUrl?: string;
   gradient: string;
   metrics?: string;
 }
 
 export const PROJECTS: ProjectItem[] = [
+  {
+    id: "mavronex-voice",
+    title: "MavroNex Voice AI",
+    category: "AI & Data",
+    summary:
+      "Bilingual AI voice assistant demo (বাংলা & English) where visitors can speak directly to learn about MavroNex Solutions, our founders, services, and projects using 96kbps neural voices.",
+    stack: ["Voice AI", "Next.js", "বাংলা & English", "Neural TTS"],
+    badge: "Live Voice AI",
+    liveUrl: "https://mavronex-voice.vercel.app/",
+    gradient: "from-cobalt/20 via-indigo-500/10 to-transparent",
+    metrics: "BN-BD & EN-US",
+  },
   {
     id: "agrochrono",
     title: "AgroChrono BD",

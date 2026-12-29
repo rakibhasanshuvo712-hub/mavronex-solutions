@@ -29,6 +29,15 @@ export function Footer() {
               Founders
             </a>
             <a
+              href={COMPANY.voiceUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1 transition-colors hover:text-white"
+            >
+              Voice AI
+              <ArrowUpRight className="h-3.5 w-3.5" />
+            </a>
+            <a
               href={COMPANY.facebook}
               target="_blank"
               rel="noopener noreferrer"

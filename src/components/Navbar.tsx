@@ -1,9 +1,10 @@
 "use client";
 
 import React, { useEffect, useState } from "react";
-import { Menu, X, ArrowUpRight } from "lucide-react";
+import { Menu, X, ArrowUpRight, Mic } from "lucide-react";
 import { AnimatePresence, motion } from "framer-motion";
 import { Logo } from "./Logo";
+import { COMPANY } from "@/lib/data";
 
 const NAV_LINKS = [
   { label: "Services", href: "#services" },
@@ -48,7 +49,16 @@ export function Navbar() {
           ))}
         </nav>
 
-        <div className="hidden items-center gap-3 md:flex">
+        <div className="hidden items-center gap-2.5 md:flex">
+          <a
+            href={COMPANY.voiceUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1.5 rounded-xl border border-cobalt/25 bg-cobalt/10 px-3.5 py-2 text-sm font-semibold text-cobalt transition-all hover:bg-cobalt hover:text-white"
+          >
+            <Mic className="h-3.5 w-3.5" />
+            Voice AI
+          </a>
           <a
             href="#contact"
             className="inline-flex items-center gap-1.5 rounded-xl bg-ink px-4 py-2 text-sm font-semibold text-canvas transition-all hover:bg-cobalt"
@@ -89,9 +99,19 @@ export function Navbar() {
                 </a>
               ))}
               <a
+                href={COMPANY.voiceUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={() => setMobileOpen(false)}
+                className="mt-2 inline-flex items-center justify-center gap-2 rounded-xl border border-cobalt/25 bg-cobalt/10 px-4 py-3 text-sm font-semibold text-cobalt"
+              >
+                <Mic className="h-4 w-4" />
+                Try Voice AI (বাংলা / EN)
+              </a>
+              <a
                 href="#contact"
                 onClick={() => setMobileOpen(false)}
-                className="mt-2 inline-flex items-center justify-center gap-2 rounded-xl bg-cobalt px-4 py-3 text-sm font-semibold text-white"
+                className="mt-1 inline-flex items-center justify-center gap-2 rounded-xl bg-cobalt px-4 py-3 text-sm font-semibold text-white"
               >
                 Start a Project
                 <ArrowUpRight className="h-4 w-4" />
