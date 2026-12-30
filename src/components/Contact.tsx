@@ -3,6 +3,7 @@
 import React, { useState } from "react";
 import { motion } from "framer-motion";
 import {
+  Activity,
   ArrowUpRight,
   CheckCircle2,
   Mail,
@@ -79,6 +80,28 @@ export function Contact() {
                     </div>
                   </div>
                   <ArrowUpRight className="h-4 w-4 text-cobalt" />
+                </a>
+
+                <a
+                  href={COMPANY.siteSasthoUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center justify-between gap-3 rounded-2xl border border-emeraldBrand/30 bg-emeraldBrand/[0.06] p-4 transition-colors hover:border-emeraldBrand hover:bg-emeraldBrand/[0.1]"
+                >
+                  <div className="flex items-center gap-3">
+                    <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-emeraldBrand text-white">
+                      <Activity className="h-4 w-4" />
+                    </div>
+                    <div>
+                      <div className="text-xs font-medium text-emeraldBrand">
+                        Free Tool · 10-Point Check
+                      </div>
+                      <div className="text-sm font-semibold text-ink">
+                        Check Your Website with SiteSastho
+                      </div>
+                    </div>
+                  </div>
+                  <ArrowUpRight className="h-4 w-4 text-emeraldBrand" />
                 </a>
 
                 <a

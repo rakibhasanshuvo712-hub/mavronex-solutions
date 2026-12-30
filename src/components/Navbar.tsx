@@ -47,6 +47,14 @@ export function Navbar() {
               {item.label}
             </a>
           ))}
+          <a
+            href={COMPANY.siteSasthoUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="rounded-lg px-3.5 py-2 text-sm font-medium text-emeraldBrand transition-colors hover:bg-emeraldBrand/10"
+          >
+            SiteSastho
+          </a>
         </nav>
 
         <div className="hidden items-center gap-2.5 md:flex">

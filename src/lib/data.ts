@@ -6,6 +6,7 @@ export const COMPANY = {
   email: "rakibhasanshuvo712@gmail.com",
   facebook: "https://www.facebook.com/profile.php?id=61596866216684",
   voiceUrl: "https://mavronex-voice.vercel.app/",
+  siteSasthoUrl: "https://sitesastho.vercel.app/",
   github: "https://github.com/rakibhasanshuvo712-hub/mavronex-solutions",
   availability: "Open for Q1 2027 Projects",
 };
@@ -139,6 +140,19 @@ export const PROJECTS: ProjectItem[] = [
     liveUrl: "https://mavronex-voice.vercel.app/",
     gradient: "from-cobalt/20 via-indigo-500/10 to-transparent",
     metrics: "EN-US & BN-BD",
+  },
+  {
+    id: "sitesastho",
+    title: "SiteSastho",
+    category: "Web & SaaS",
+    summary:
+      "Free website health checker by MavroNex Solutions that audits PageSpeed, mobile responsiveness, UX & layout, broken links, runtime errors, HTTPS, and SEO — delivering a clear 10-point report in seconds.",
+    stack: ["Next.js", "TypeScript", "SEO & Audits", "PageSpeed"],
+    badge: "Free Tool • Live",
+    liveUrl: "https://sitesastho.vercel.app/",
+    repoUrl: "https://github.com/rakibhasanshuvo712-hub/web-doctor",
+    gradient: "from-emeraldBrand/20 via-cobalt/10 to-transparent",
+    metrics: "10-point health audit",
   },
   {
     id: "agrochrono",
