@@ -4,7 +4,7 @@ Official website for **MavroNex Solutions** — a modern software engineering, S
 
 ## Leadership
 - **Meherin Jahan** — Co-Founder & CEO · [Portfolio](https://portfoliomeherin.vercel.app/) · [GitHub](https://github.com/meherin02)
-- **Rakib Hasan Shuvo** — Co-Founder & CTO · [Portfolio](https://rakibhasanshuvo712-hub.github.io/portfolio/) · [GitHub](https://github.com/rakibhasanshuvo712-hub)
+- **Rakib Hasan Shuvo** — Co-Founder & CTO · [Portfolio](https://rakib-portfolio-taupe.vercel.app/) · [GitHub](https://github.com/rakibhasanshuvo712-hub)
 
 ## Connect
 - **Facebook:** [MavroNex Solutions on Facebook](https://www.facebook.com/profile.php?id=61596866216684)

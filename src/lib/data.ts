@@ -304,7 +304,7 @@ export const FOUNDERS = [
     avatar: "https://avatars.githubusercontent.com/u/298259481?v=4",
     bio: "Software engineer and Computer Science & Engineering student spearheading system architecture, backend engineering, mobile apps, and developer tooling at MavroNex Solutions — building scalable foundations from Dhaka for the world.",
     specialties: ["System Architecture", "TypeScript & Node.js", "Kotlin / Android", "SaaS Platforms"],
-    portfolio: "https://rakibhasanshuvo712-hub.github.io/portfolio/",
+    portfolio: "https://rakib-portfolio-taupe.vercel.app/",
     github: "https://github.com/rakibhasanshuvo712-hub",
     email: "mailto:rakibhasanshuvo712@gmail.com",
     accent: "indigo" as const,
